@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=Syne:wght@700;800&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Syne", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-accent-orange: #F27D26;
+  --color-accent-orange-hover: #e26a12;
+  --color-dark-bg: #0A0A0A;
+  --color-dark-panel: #141414;
+}
+
+/* Custom scrollbar matching Bold Typography */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0A0A0A;
+  border-left: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #F27D26;
+  border: 2px solid #0A0A0A;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #e26a12;
+}
+
+/* Bold watermark styling */
+.text-watermark {
+  font-family: "Syne", sans-serif;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.05em;
+  color: rgba(255, 255, 255, 0.02);
+  user-select: none;
+}
+
+/* Monospace bracket wrapper helper */
+.mono-bracket::before {
+  content: "[ ";
+  opacity: 0.5;
+}
+.mono-bracket::after {
+  content: " ]";
+  opacity: 0.5;
+}
+
+/* Thick geometric border framing matching the theme's v.01 aesthetic */
+.brutalist-card {
+  background-color: #141414;
+  border: 2px solid rgba(255, 255, 255, 0.08);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.brutalist-card:hover {
+  border-color: #F27D26;
+  box-shadow: 0 10px 30px -10px rgba(242, 125, 38, 0.15);
+}
+
+/* Button style */
+.btn-brutalist {
+  background-color: #F27D26;
+  color: #000000;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  border: 1px solid #F27D26;
+  transition: all 0.2s ease;
+}
+
+.btn-brutalist:hover {
+  background-color: transparent;
+  color: #F5F5F5;
+  border-color: #F5F5F5;
+}

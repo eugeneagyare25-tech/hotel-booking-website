@@ -1,0 +1,6 @@
+{
+  "name": "Kwahu Serenity Lodge",
+  "description": "Luxurious boutique lodge nestled in the breathtaking cliffs of Kwahu, Ghana. Features virtual suite tours, experience planner, live booking engine, gourmet dining menu, and an interactive AI Concierge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
